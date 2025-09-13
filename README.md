@@ -1,8 +1,10 @@
 # Proswpikos-Arithmos-Generator
 Λογισμικό παραγωγής όλων των Ελληνικών Προσωπικών Αριθμών
 
-
-https://www.reddit.com/r/greece/comments/1n3czwq/%CE%BF_%CF%80%CE%BF%CE%BB%CF%85%CF%80%CF%8C%CE%B8%CE%B7%CF%84%CE%BF%CF%82_%CE%B1%CE%BB%CE%B3%CF%8C%CF%81%CE%B9%CE%B8%CE%BC%CE%BF%CF%82_%CE%B3%CE%B9%CE%B1_%CF%84%CE%BF%CE%BD_%CF%80%CF%81%CE%BF%CF%83%CF%89%CF%80%CE%B9%CE%BA%CE%BF_%CE%B1%CF%81%CE%B9%CE%B8%CE%BC%CF%8C/?utm_source=share&utm_medium=web3x&utm_name=web3xcss&utm_term=1
+Με βάση το reverse-engineering απο εδώ:  
+https://www.reddit.com/r/greece/comments/1n3czwq/ο_πολυπόθητος_αλγόριθμος_για_τον_προσωπικο_αριθμό/
+του 
+```Ambitious-Gas-6298```
 
 # ΓΙΑΤΙ;
 Με βάση αυτό τον τρομερό χρήστη Ambitious-Gas-6298 που βρήκε τον αλγόριθμο παραγωγής των γραμμάτων-αριθμών στο 3ο ψηφιο του ΠΑ (προσωπικού αριθμού) της ελληνικής κυβέρνησης, εφτιαξα αυτό το σκριπτακι σε Python για μας τους ψυχαναγκαστικούς για να "δούμε" όλους τους συνδιασμούς που μπορούμε να παρουμε, μιας και ειναι συνδεδεμένοι με το ΑΦΜ μας, οπότε και μοναδικοί.
